@@ -1,6 +1,9 @@
-# Troubleshooting Matter in Home Assistant: Govee and IKEA KAJPLATS
+---
+title:  "Troubleshooting Matter in Home Assistant: Govee and IKEA KAJPLATS0"
+date:   2026-12-06 17:00:00 +0000
+categories: tech tutorial HomeLab Home Assistant Matter Thread
+---
 
-*December 6, 2026 · HomeLab · Home Assistant · Matter · Thread*
 
 Adding Matter devices to Home Assistant should be straightforward. However, I recently encountered commissioning issues with four Govee lights (Matter over Wi-Fi) and IKEA KAJPLATS bulbs (Matter over Thread).
 
