@@ -2,12 +2,17 @@
 #theme: minimal-mistakes-jekyll
 remote_theme: "mmistakes/minimal-mistakes@4.26.2"
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
   - jekyll-relative-links
   - jekyll/scholar
   - jekyll-seo-tag
   - jekyll-include-cache
   - jekyll-github-metadata
+
+# Keep Gist embeds without fetching their raw content during builds.
+gist:
+  noscript: false
 
 relative_links:
   enabled: true

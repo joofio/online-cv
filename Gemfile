@@ -20,6 +20,7 @@ group :jekyll_plugins do
   gem 'jekyll-relative-links'
   gem 'jekyll-seo-tag'
   gem 'jekyll-gist'
+  gem 'jekyll-remote-theme'
   gem 'jekyll-github-metadata'
 end
 
