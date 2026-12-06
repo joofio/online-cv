@@ -10,7 +10,7 @@
       "perc": 85
     },
     {
-      "name": "Data Management ",
+      "name": "Data Management",
       "perc": 90
     },
     {
@@ -37,7 +37,7 @@
       "name": "PhD in Health Data Science",
       "institution": "Faculty of Medicine of University of Porto, Portugal",
       "date": "2019 - 2024",
-      "tag": "Specialization in Federated Learning, Data modelling, Generative networks and real word evidence"
+      "tag": "Specialization in Federated Learning, Data modelling, Generative networks and real-world evidence"
     },
     {
       "name": "Master in Medical Informatics",
@@ -52,7 +52,7 @@
       "tag": "Focus on data modelling and interoperability"
     },
     {
-      "name": "Msc in Pharmaceutical Sciences",
+      "name": "MSc in Pharmaceutical Sciences",
       "institution": "Faculty of Pharmacy of University of Porto, Portugal",
       "date": "2008 - 2013",
       "tag": "Degree to practice pharmacy in community and hospital setting"
@@ -81,7 +81,7 @@
       "date": "2021 - Present",
       "location": "Worldwide",
       "description": [
-        "Product Owner for gravitate-Health Project: developing, managing and defining features for the product",
+        "Product Owner for Gravitate-Health Project: developing, managing and defining features for the product",
         "Develop, implement, validate and monitor AI-based systems for Healthcare",
         "Co-authorship of IHE Pharmacy FHIR Profiles on prescription, dispense and drug adverse events",
         "Creating FHIR servers for medicine regulation, IDMP compatible.",
@@ -92,7 +92,7 @@
     {
       "position": "Assistant Professor",
       "date": "2019 - Present",
-      "location": "Faculty of Medicine Of University Porto, Porto",
+      "location": "Faculty of Medicine, University of Porto, Porto",
       "description": [
         "Lecturing classes about interoperability, data standards, Health information systems and health data science",
         "Creating infrastructure for practical classes support"
@@ -114,7 +114,7 @@
       "date": "2016 - Present",
       "location": "NanoSTIMA, Porto",
       "description": [
-        "Researching superior tools to support causality assessment in the pharmacovigilance centres. Provide faster, better and more efficiently drug information to the population.",
+        "Researching superior tools to support causality assessment in the pharmacovigilance centres. Delivering faster, more reliable drug information to the public.",
         "Currently developing evaluation methods for biomedical systems and natural language processing of biomedical papers."
       ]
     },
@@ -123,7 +123,7 @@
       "date": "2016 - 2018",
       "location": "Alert Life Sciences Computing, Porto",
       "description": [
-        "Aimed to provide the best medication information for the software in 13 countries. Integrated different information sources into the product, along with communicating with clients, governmental institutions and information providers.",
+        "Maintained medication content for the product across 13 countries. Integrated different information sources into the product, along with communicating with clients, governmental institutions and information providers.",
         "Integration of several data sources into the application",
         "Creating ETL processes for incremental updates of information, focusing on data quality and patient safety",
         "Implementation of automatic mechanisms for client support "
@@ -134,7 +134,7 @@
       "date": "2014 - 2016",
       "location": "Alert Life Sciences Computing, Porto",
       "description": [
-        "Data and business analysis for hospitals over 13 countries. Great involvement with features development, helping both functional analysis and development teams.",
+        "Data and business analysis for hospitals in 13 countries, supporting functional analysis and development teams.",
         "Quality control of content produced for 1+ years",
         "Functional analysis for several features for 3+ years",
         "Implementation consultant in over 5 projects"
@@ -151,7 +151,7 @@
     {
       "icon": "bi bi-globe2",
       "title": "Consultant",
-      "description": "Product Owner, FHIR/IHE expert, implementations across 13+ countries",
+      "description": "Product Owner, FHIR/IHE expert, implementations across 13 countries",
       "link": "#resume"
     },
     {
